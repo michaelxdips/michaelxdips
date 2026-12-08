@@ -70,7 +70,7 @@
 </ul>
 
 <h3>Selamat datang di 🇮🇩 Semarang!</h3>
-<p>Currently, the weather is: <b>30°C, <i>moderate drizzle</i></b>.<br/>Today, the sun rises at <b>05:14</b> and sets at <b>17:45</b> (WIB).</p>
+<p>Currently, the weather is: <b>31°C, <i>light drizzle</i></b>.<br/>Today, the sun rises at <b>05:14</b> and sets at <b>17:45</b> (WIB).</p>
 
 <h3>Where to find me</h3>
 <p>
@@ -80,5 +80,5 @@
 </p>
 
 ------------
-<p align="center">This <i>README</i> file is generated <b>every 6 hours</b>!<br/>Last refresh: Monday 7 December at 14:02 WIB</p>
+<p align="center">This <i>README</i> file is generated <b>every 6 hours</b>!<br/>Last refresh: Tuesday 8 December at 08:34 WIB</p>
 <p align="center"><a href="https://github.com/michaelxdips/michaelxdips/actions/workflows/readme.yml"><img alt="README build" src="https://github.com/michaelxdips/michaelxdips/actions/workflows/readme.yml/badge.svg" /></a> <img alt="Stars" src="https://img.shields.io/github/stars/michaelxdips/michaelxdips?style=flat-square&labelColor=343b41"/> <img alt="Forks" src="https://img.shields.io/github/forks/michaelxdips/michaelxdips?style=flat-square&labelColor=343b41"/></p>
